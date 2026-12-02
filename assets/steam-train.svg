@@ -94,6 +94,9 @@
   </g>
   <path d="M55 333H493V358H55Z" fill="#141e27" stroke="#080e14" stroke-width="7"/>
   <path d="M66 347H482" stroke="#8b9498" stroke-width="5"/>
+  <path d="M49 337H24V358H49Z" fill="#26323a" stroke="#0a1118" stroke-width="5"/>
+  <path d="M24 344H8V352H24" fill="none" stroke="#aeb5b0" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="9" cy="348" r="5" fill="#b79a69" stroke="#111a20" stroke-width="2"/>
   <!-- two identical two axle tender bogies -->
   <g id="tender-bogie-a">
     <path d="M91 354H226" stroke="#101820" stroke-width="22" stroke-linecap="round"/>
