@@ -90,8 +90,8 @@
     <path d="M110 354L123 372H194L207 354" fill="none" stroke="#68757c" stroke-width="8"/>
     <path d="M125 350L138 337H179L192 350" fill="none" stroke="#9a8057" stroke-width="4"/>
     <path d="M137 342L145 354M180 342L172 354" stroke="#aeb3ad" stroke-width="4"/>
-    <g transform="translate(121 398)"><use xlink:href="#tender-wheel"/></g>
-    <g transform="translate(198 398)"><use xlink:href="#tender-wheel"/></g>
+    <g transform="translate(121 425)"><use xlink:href="#tender-wheel"/></g>
+    <g transform="translate(198 425)"><use xlink:href="#tender-wheel"/></g>
   </g>
   <g id="tender-bogie-b">
     <path d="M307 354H444" stroke="#101820" stroke-width="22" stroke-linecap="round"/>
@@ -99,8 +99,8 @@
     <path d="M326 354L339 372H412L425 354" fill="none" stroke="#68757c" stroke-width="8"/>
     <path d="M341 350L354 337H397L410 350" fill="none" stroke="#9a8057" stroke-width="4"/>
     <path d="M353 342L361 354M396 342L388 354" stroke="#aeb3ad" stroke-width="4"/>
-    <g transform="translate(337 398)"><use xlink:href="#tender-wheel"/></g>
-    <g transform="translate(414 398)"><use xlink:href="#tender-wheel"/></g>
+    <g transform="translate(337 425)"><use xlink:href="#tender-wheel"/></g>
+    <g transform="translate(414 425)"><use xlink:href="#tender-wheel"/></g>
   </g>
   <path d="M240 348H292V367H240Z" fill="#202d34" stroke="#9d8052" stroke-width="4"/>
   <circle cx="266" cy="356" r="8" fill="url(#brass)"/>
@@ -214,7 +214,7 @@
 </g>
 
 <!-- Pilot truck and three coupled driving wheels -->
-<g transform="translate(1322 402)"><use xlink:href="#pilot-wheel"/></g>
+<g transform="translate(1322 426)"><use xlink:href="#pilot-wheel"/></g>
 <g transform="translate(780 402)">
   <g><use xlink:href="#drive-wheel"/><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="1.55s" repeatCount="indefinite"/></g>
 </g>
@@ -229,12 +229,21 @@
 <path d="M772 347H1160" stroke="#6d7778" stroke-width="4"/>
 <!-- Main connecting rod and crank pins -->
 <g>
-  <animateTransform attributeName="transform" type="translate" values="0 0;0 34;0 0;0 -34;0 0" dur="1.55s" repeatCount="indefinite"/>
-  <path d="M780 402H1152" stroke="#111a21" stroke-width="17" stroke-linecap="round"/>
-  <path d="M780 402H1152" stroke="#9ea7a7" stroke-width="7" stroke-linecap="round"/>
-  <circle cx="780" cy="402" r="13" fill="#c2a16c" stroke="#172129" stroke-width="5"/>
-  <circle cx="966" cy="402" r="13" fill="#c2a16c" stroke="#172129" stroke-width="5"/>
-  <circle cx="1152" cy="402" r="13" fill="#c2a16c" stroke="#172129" stroke-width="5"/>
+  <path d="M780 402H1152" stroke="#111a21" stroke-width="17" stroke-linecap="round">
+    <animate attributeName="d" values="M780 402H1152;M780 431H1152;M780 402H1152;M780 373H1152;M780 402H1152" keyTimes="0;.25;.5;.75;1" dur="1.55s" repeatCount="indefinite"/>
+  </path>
+  <path d="M780 402H1152" stroke="#9ea7a7" stroke-width="7" stroke-linecap="round">
+    <animate attributeName="d" values="M780 402H1152;M780 431H1152;M780 402H1152;M780 373H1152;M780 402H1152" keyTimes="0;.25;.5;.75;1" dur="1.55s" repeatCount="indefinite"/>
+  </path>
+  <circle r="13" fill="#c2a16c" stroke="#172129" stroke-width="5">
+    <animate attributeName="cy" values="402;431;402;373;402" keyTimes="0;.25;.5;.75;1" dur="1.55s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="966" r="13" fill="#c2a16c" stroke="#172129" stroke-width="5">
+    <animate attributeName="cy" values="402;431;402;373;402" keyTimes="0;.25;.5;.75;1" dur="1.55s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1152" r="13" fill="#c2a16c" stroke="#172129" stroke-width="5">
+    <animate attributeName="cy" values="402;431;402;373;402" keyTimes="0;.25;.5;.75;1" dur="1.55s" repeatCount="indefinite"/>
+  </circle>
 </g>
 <path d="M752 360H1180" stroke="#131d23" stroke-width="8"/>
 <path d="M752 358H1180" stroke="#8c9695" stroke-width="3"/>
